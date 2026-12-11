@@ -3,8 +3,8 @@
    Color Palette:
    - Background: #080808
    - Secondary:  #111111
-   - Electric Blue: #3B82F6
-   - Deep Blue:    #1D4ED8
+   - Red:        #D7192D
+   - Dark Red:   #8B0000
    - White:      #FFFFFF
    - Gray:       #A0A0A0
 ========================================================= */
@@ -12,8 +12,8 @@
 :root {
   --bg-main: #080808;
   --bg-secondary: #111111;
-  --color-red: #3B82F6;
-  --color-dark-red: #1D4ED8;
+  --color-red: #D7192D;
+  --color-dark-red: #8B0000;
   --color-white: #FFFFFF;
   --color-gray: #A0A0A0;
   --border-subtle: rgba(255, 255, 255, 0.1);
@@ -325,8 +325,8 @@ a {
   inset: -20px;
   background: radial-gradient(
     circle at 50% 38%,
-    rgba(59, 130, 246, 0.25) 0%,
-    rgba(29, 78, 216, 0.12) 45%,
+    rgba(215, 25, 45, 0.25) 0%,
+    rgba(139, 0, 0, 0.12) 45%,
     rgba(8, 8, 8, 0) 72%
   );
   pointer-events: none;
@@ -454,7 +454,7 @@ a {
 
 .card:hover {
   transform: translateY(-3px);
-  border-color: rgba(59, 130, 246, 0.45);
+  border-color: rgba(215, 25, 45, 0.45);
 }
 
 /* =========================================================
@@ -485,8 +485,8 @@ a {
   justify-content: space-between;
   padding: 28px;
   border-radius: 12px;
-  border: 1px solid rgba(59, 130, 246, 0.35);
-  background: linear-gradient(145deg, #1D4ED8 0%, #102B59 52%, #080F1D 100%);
+  border: 1px solid rgba(215, 25, 45, 0.35);
+  background: linear-gradient(145deg, #8B0000 0%, #4d070e 52%, #190709 100%);
 }
 
 .quote-mark {
@@ -554,7 +554,7 @@ a {
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  border: 1px solid rgba(59, 130, 246, 0.5);
+  border: 1px solid rgba(215, 25, 45, 0.5);
   background-color: var(--bg-main);
   color: var(--color-red);
   display: flex;
@@ -644,7 +644,7 @@ a {
   width: 40px;
   height: 40px;
   border-radius: 8px;
-  border: 1px solid rgba(59, 130, 246, 0.3);
+  border: 1px solid rgba(215, 25, 45, 0.3);
   background-color: var(--bg-main);
   color: var(--color-red);
   display: flex;
@@ -715,7 +715,7 @@ a {
   width: 48px;
   height: 48px;
   border-radius: 10px;
-  border: 1px solid rgba(59, 130, 246, 0.35);
+  border: 1px solid rgba(215, 25, 45, 0.35);
   background-color: var(--bg-main);
   color: var(--color-red);
   display: flex;
@@ -764,7 +764,7 @@ a {
 
 .achievement-card {
   padding: 30px;
-  border-color: rgba(59, 130, 246, 0.35);
+  border-color: rgba(215, 25, 45, 0.35);
   background: linear-gradient(145deg, #1b0709 0%, #111111 55%, #0d0506 100%);
 }
 
@@ -785,8 +785,8 @@ a {
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  border: 1px solid rgba(59, 130, 246, 0.5);
-  background-color: rgba(59, 130, 246, 0.15);
+  border: 1px solid rgba(215, 25, 45, 0.5);
+  background-color: rgba(215, 25, 45, 0.15);
   color: var(--color-red);
   display: flex;
   align-items: center;
@@ -878,7 +878,7 @@ a {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  border: 1px solid rgba(59, 130, 246, 0.5);
+  border: 1px solid rgba(215, 25, 45, 0.5);
   background-color: var(--bg-main);
   color: var(--color-red);
   display: flex;
@@ -949,7 +949,7 @@ a {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  border: 1px solid rgba(59, 130, 246, 0.6);
+  border: 1px solid rgba(215, 25, 45, 0.6);
   background-color: var(--bg-secondary);
   color: var(--color-white);
   font-size: 1.15rem;
@@ -1071,97 +1071,5 @@ a {
 
   .card {
     transition: none;
-  }
-}
-
-
-/* =========================================================
-   MOBILE PORTRAIT FIX
-   Keeps the photo visible, correctly proportioned, and
-   compact on narrow screens such as Android phones.
-========================================================= */
-.hero-grid {
-  align-items: start;
-}
-
-.hero-portrait-wrap {
-  width: 100%;
-  min-width: 0;
-  margin-top: 8px;
-}
-
-.portrait-frame {
-  width: min(100%, 380px);
-  max-width: 380px;
-  min-height: 0;
-  aspect-ratio: 4 / 5;
-  margin: 0 auto;
-}
-
-.portrait-frame img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  object-fit: cover;
-  object-position: center 24%;
-}
-
-@media (max-width: 639px) {
-  .hero-section {
-    padding-top: 24px;
-    padding-bottom: 40px;
-  }
-
-  .hero-banner {
-    margin-bottom: 22px;
-  }
-
-  .hero-oversized {
-    font-size: clamp(3.2rem, 17vw, 6.5rem);
-    line-height: 0.9;
-    overflow-wrap: anywhere;
-  }
-
-  .hero-grid {
-    gap: 26px;
-  }
-
-  .hero-name {
-    font-size: clamp(2.45rem, 11vw, 3.6rem);
-    overflow-wrap: anywhere;
-  }
-
-  .hero-paragraphs {
-    font-size: 0.94rem;
-  }
-
-  .hero-buttons {
-    gap: 10px;
-  }
-
-  .hero-buttons .btn {
-    width: 100%;
-  }
-
-  .portrait-frame {
-    width: min(100%, 340px);
-  }
-
-  .portrait-caption {
-    gap: 8px;
-    padding: 28px 14px 12px;
-    font-size: 0.68rem;
-  }
-}
-
-@media (max-width: 360px) {
-  .container {
-    padding-left: 16px;
-    padding-right: 16px;
-  }
-
-  .brand-logo {
-    font-size: 1.25rem;
   }
 }
